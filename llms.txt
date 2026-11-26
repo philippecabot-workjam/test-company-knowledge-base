@@ -1,0 +1,40 @@
+# Brightside Retail Co. Knowledge Base
+
+> Company knowledge base for Brightside Retail Co., a fictional general-merchandise retailer. Covers customer-facing policies, promotions and loyalty, the product catalog, and internal store guides, procedures, and FAQs. Each link points to the raw markdown of a single topic; follow the relevant links to answer a question.
+
+This file is the index for an LLM agent. The detailed content lives in the linked markdown files and is fetched on demand.
+
+## Policies
+- [Return & Refund Policy](https://raw.githubusercontent.com/philippecabot-workjam/test-company-knowledge-base/main/policies/return-and-refund-policy.md): Return windows (30-day general, 15 electronics, 45 apparel), refund methods and timing, online returns, and exceptions.
+- [Privacy Policy](https://raw.githubusercontent.com/philippecabot-workjam/test-company-knowledge-base/main/policies/privacy-policy.md): What customer data is collected, how it is used and shared, retention periods, and customer privacy choices.
+- [Code of Conduct](https://raw.githubusercontent.com/philippecabot-workjam/test-company-knowledge-base/main/policies/code-of-conduct.md): Employee values, prohibited conduct, the 25% employee discount rules, the Ethics Line, and progressive discipline.
+- [Employee Handbook](https://raw.githubusercontent.com/philippecabot-workjam/test-company-knowledge-base/main/policies/employee-handbook.md): Hours, biweekly pay, PTO by tenure, paid holidays, benefits (401k match), scheduling, and HR contact.
+
+## Promotions & Loyalty
+- [Current Promotions](https://raw.githubusercontent.com/philippecabot-workjam/test-company-knowledge-base/main/promotions/current-promotions.md): Active holiday-season offers, doorbusters, coupon codes, price-match, and BOPIS.
+- [Loyalty Program (Brightside Rewards)](https://raw.githubusercontent.com/philippecabot-workjam/test-company-knowledge-base/main/promotions/loyalty-program.md): How points are earned and redeemed, membership tiers (Blue/Silver/Gold), and sign-up.
+- [Seasonal Sales Calendar](https://raw.githubusercontent.com/philippecabot-workjam/test-company-knowledge-base/main/promotions/seasonal-sales-calendar.md): Recurring sale events by season (winter, spring, summer, fall) and their focus.
+
+## Products
+- [Product Catalog Overview](https://raw.githubusercontent.com/philippecabot-workjam/test-company-knowledge-base/main/products/product-catalog-overview.md): Department structure, SKU/pricing conventions, warranties, and private-label brands.
+- [Electronics](https://raw.githubusercontent.com/philippecabot-workjam/test-company-knowledge-base/main/products/electronics.md): TVs, computers, phones, audio, smart home, install/setup services, and the 15-day return window.
+- [Apparel](https://raw.githubusercontent.com/philippecabot-workjam/test-company-knowledge-base/main/products/apparel.md): Men's, women's, and kids' clothing, footwear, sizing, fabric care, and the 45-day return window.
+- [Home & Kitchen](https://raw.githubusercontent.com/philippecabot-workjam/test-company-knowledge-base/main/products/home-and-kitchen.md): Kitchen and home goods, major appliances, private labels, delivery, and returns.
+
+## Store Guides
+- [Store Opening & Closing Procedure](https://raw.githubusercontent.com/philippecabot-workjam/test-company-knowledge-base/main/guides/store-opening-procedure.md): Opening and closing steps, till counts, safety walks, and key/access control.
+- [BrightPOS Register Guide](https://raw.githubusercontent.com/philippecabot-workjam/test-company-knowledge-base/main/guides/cash-register-pos-guide.md): Signing in, ringing sales, payment types, refunds, and common register issues.
+- [Inventory Management Guide](https://raw.githubusercontent.com/philippecabot-workjam/test-company-knowledge-base/main/guides/inventory-management.md): Receiving shipments, FIFO stocking, cycle counts, replenishment, markdowns, and shrink.
+- [Customer Service Guide](https://raw.githubusercontent.com/philippecabot-workjam/test-company-knowledge-base/main/guides/customer-service-guide.md): The service standard, handling complaints (LAST), escalation, and phone/online service.
+
+## Procedures
+- [Returns Processing Procedure](https://raw.githubusercontent.com/philippecabot-workjam/test-company-knowledge-base/main/procedures/returns-processing-procedure.md): Staff steps to process a return in BrightPOS, refund timing, no-receipt handling, and disposition.
+- [Incident & Safety Procedure](https://raw.githubusercontent.com/philippecabot-workjam/test-company-knowledge-base/main/procedures/incident-and-safety-procedure.md): Medical emergencies, spills, fire, severe weather, robbery, and incident reporting.
+- [Loss Prevention Procedure](https://raw.githubusercontent.com/philippecabot-workjam/test-company-knowledge-base/main/procedures/loss-prevention.md): Shrink, deterrence, handling suspected theft, internal loss, and cash controls.
+
+## FAQ
+- [Customer FAQ](https://raw.githubusercontent.com/philippecabot-workjam/test-company-knowledge-base/main/faq/customer-faq.md): Common customer questions on orders, shipping, returns, rewards, products, and contact.
+- [Employee FAQ](https://raw.githubusercontent.com/philippecabot-workjam/test-company-knowledge-base/main/faq/employee-faq.md): Common employee questions on pay, scheduling, the discount, benefits, and on-the-job procedures.
+
+## Events
+- [Employee Holiday Party 2026](https://raw.githubusercontent.com/philippecabot-workjam/test-company-knowledge-base/main/events/holiday-party.md): Date, venue, RSVP, dress code, food, activities, and prizes for the 2026 staff holiday party.
